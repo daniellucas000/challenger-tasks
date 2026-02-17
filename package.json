@@ -1,0 +1,17 @@
+{
+  "name": "task-01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "csv-generate": "^4.5.0",
+    "csv-parse": "^6.1.0"
+  }
+}
